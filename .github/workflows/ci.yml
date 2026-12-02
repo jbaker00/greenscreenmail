@@ -1,0 +1,15 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  build-test:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate project
+        run: xcodegen generate -s project.yml -p .
+      - name: Unit tests (macOS)
+        run: xcodebuild -project GreenScreenMail.xcodeproj -scheme GreenScreenMail -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO test
+      - name: Build (iPad simulator)
+        run: xcodebuild -project GreenScreenMail.xcodeproj -scheme 'GreenScreenMail-iPad' -destination 'platform=iOS Simulator,name=iPad (A16),OS=latest' CODE_SIGNING_ALLOWED=NO build

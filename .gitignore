@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Xcode / build output
+xcuserdata/
+DerivedData/
+build/
+*.xcresult
+*.xcarchive
+*.ipa
+
+# Local-only config and secrets (none should ever be committed)
+.env
+*.pem
+*.key
+*.p8
+*.p12
+*.mobileprovision
+**/GoogleService-Info.plist
+Config/Secrets.xcconfig
+
+# Private working notes
+docs/private/
+docs/security-reviews/
+study_pack/

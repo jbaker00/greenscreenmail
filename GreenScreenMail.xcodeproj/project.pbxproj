@@ -1,0 +1,928 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00F6912A1E88A9B8D6488C23 /* MainMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD4519B9957F9E34B5DA01F1 /* MainMenuView.swift */; };
+		013B5F500F086EF2DA187D5C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AEF897D69A1D5BD33DA8D22C /* PrivacyInfo.xcprivacy */; };
+		014A0239265E5445AE9934FF /* AppPassword.swift in Sources */ = {isa = PBXBuildFile; fileRef = 077278FEA26E13B0E0181C17 /* AppPassword.swift */; };
+		044C4518A2D8231D36D99D2F /* MailStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11E10EE6D3448CA6E328C8C0 /* MailStore.swift */; };
+		05854630FD5F2C901CD58BDE /* AddressBook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56DFFD3BA9CF36C31C0D78EE /* AddressBook.swift */; };
+		09ED4A0FDC385E1623A162D1 /* mailbox-triad.wav in Resources */ = {isa = PBXBuildFile; fileRef = C3F100C8D51EC58143977BCF /* mailbox-triad.wav */; };
+		0A9A805F1D975094768A0624 /* EngagementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CB9EF489BC4851A1F75054E /* EngagementTests.swift */; };
+		13622BF189D104E994B701FB /* IMAPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187C497EEACFA764649B9CEA /* IMAPClient.swift */; };
+		1364485F79AD3C079AA91CA9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1ABD8E7858EFE362CA85384D /* Assets.xcassets */; };
+		1A58C48891AD58C90992A577 /* MessageBodyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D99661B509014ABC371DCA11 /* MessageBodyTests.swift */; };
+		1B20260386192502E0E1E032 /* Engagement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 728E909EEA11E3BCB40B0357 /* Engagement.swift */; };
+		1C5909584044C5F9FC28E962 /* GreenScreenMailUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E094F4AA51563AD8B831FD /* GreenScreenMailUITests.swift */; };
+		1C7E5BDDBD3C5F8FE5B5E4E1 /* mailbox-triad.wav in Resources */ = {isa = PBXBuildFile; fileRef = C3F100C8D51EC58143977BCF /* mailbox-triad.wav */; };
+		1FB723537150FAADFA7D5833 /* TodoFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 783BFDC4645812DB98F74E4C /* TodoFormView.swift */; };
+		24FBEF3531FE7F67C26351D0 /* AppPassword.swift in Sources */ = {isa = PBXBuildFile; fileRef = 077278FEA26E13B0E0181C17 /* AppPassword.swift */; };
+		282B4D9DEDA3AC043867DB98 /* DemoMailbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C56E232491C151D231EB15 /* DemoMailbox.swift */; };
+		28C08DB866C39629898FFC75 /* Threading.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2839C1ECA45FC4F96CFF383 /* Threading.swift */; };
+		2DDAF7E418F8A0C8E4768E34 /* AddressBook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56DFFD3BA9CF36C31C0D78EE /* AddressBook.swift */; };
+		30AFA2035D9FD32A4CAB77D8 /* Engagement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 728E909EEA11E3BCB40B0357 /* Engagement.swift */; };
+		348D11D28BD8BB26A0CDECBF /* AutoSaveRecipientsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C96D285BED9C0B391D33D46 /* AutoSaveRecipientsTests.swift */; };
+		36D25A7F9E4DB6C4679BB438 /* MailViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5853BC9350D5F6FE36963F9C /* MailViews.swift */; };
+		3F3FD2AFD90A978AC372F329 /* UsabilityFixesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C792FE3263604D59676DA357 /* UsabilityFixesTests.swift */; };
+		40F9EE0940569DCD0D5BB483 /* GreenScreenMailApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3270E5EDC4331BC0A76CC9 /* GreenScreenMailApp.swift */; };
+		45DE01475A2CFE281287D2E7 /* ComposeAddressViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 904C26E648B83B41F2AE09FD /* ComposeAddressViews.swift */; };
+		4F941284BC04073EDE3BA507 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1ABD8E7858EFE362CA85384D /* Assets.xcassets */; };
+		551A72B8369EF867DAC2634A /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A95E1FF54A8B235956DA3D63 /* KeychainStore.swift */; };
+		5B3BA56254109D57F6C5EBE0 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60D0940B8A245BC518676B6 /* Theme.swift */; };
+		6110881221C767AA34EC18A1 /* AccountSwitchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89168D75243C24E72F89528B /* AccountSwitchTests.swift */; };
+		648492508ACC8C71E2A1EA49 /* MailSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2351DA8FE7675DDF5E606173 /* MailSound.swift */; };
+		65FD94BA92B8F2D7474E4507 /* ConversationViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E751322388699EB7E09DFA5B /* ConversationViewTests.swift */; };
+		693980B257DFD821CC267267 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AEF897D69A1D5BD33DA8D22C /* PrivacyInfo.xcprivacy */; };
+		6D4E7E230777C9CBCF7B0925 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73FCCE83CCCF846215A04558 /* ContentView.swift */; };
+		6FCA7DFA3AA6564AD71D01A0 /* OAuthSignIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = E416F6A17B6276DA9A58C7FC /* OAuthSignIn.swift */; };
+		7467EF55377FE364A0EF80BB /* MailModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77B150F828C444EC2DA111FD /* MailModels.swift */; };
+		7945CB2FFBD92FFD79C5B853 /* NetworkConnect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CB149DB9247BA98B24B8890 /* NetworkConnect.swift */; };
+		796484B0A8D581CA89A84C97 /* IMAPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187C497EEACFA764649B9CEA /* IMAPClient.swift */; };
+		7984DAD926EA5B74192CDC52 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73FCCE83CCCF846215A04558 /* ContentView.swift */; };
+		7D9D251CDB16F1B140B1243C /* MailViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5853BC9350D5F6FE36963F9C /* MailViews.swift */; };
+		7EC2E0D06EC0A16C28829D63 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60D0940B8A245BC518676B6 /* Theme.swift */; };
+		7EC886461A568388F6BEC343 /* TodoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6CB7DF37516725890203233 /* TodoItem.swift */; };
+		8A5A154D6F65834F4D24B79F /* AppSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07014EB0E721C0F4D7F0A41D /* AppSettingsView.swift */; };
+		8CF71234C69F4D83D573B403 /* NetworkConnect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CB149DB9247BA98B24B8890 /* NetworkConnect.swift */; };
+		8DEED624001CE16A5B8D51FF /* ConnectionLifecycleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45C6117624629F339B5E1108 /* ConnectionLifecycleTests.swift */; };
+		9064CF63114E9D5075E51692 /* FeatureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FAC630C4BF07DDF694B4623 /* FeatureTests.swift */; };
+		955B6565346A366349F05566 /* MainMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD4519B9957F9E34B5DA01F1 /* MainMenuView.swift */; };
+		98A0192AEF85E6748FDE5449 /* terminal-beep.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4350C517C24E8F3496E27DBA /* terminal-beep.wav */; };
+		9925A677475AAE35BD89AF38 /* MailModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77B150F828C444EC2DA111FD /* MailModels.swift */; };
+		A04A404FB3C1C94467DD62F9 /* GreenScreenMailApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3270E5EDC4331BC0A76CC9 /* GreenScreenMailApp.swift */; };
+		A6D16F0F8BCB466AE40A51C9 /* AppSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07014EB0E721C0F4D7F0A41D /* AppSettingsView.swift */; };
+		AD17619828C39839D1DF73B1 /* TodoFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 783BFDC4645812DB98F74E4C /* TodoFormView.swift */; };
+		B0AC0B0A8A8E709431F33076 /* OAuthSignIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = E416F6A17B6276DA9A58C7FC /* OAuthSignIn.swift */; };
+		B0AC2BC1D0508A5D41401CB1 /* terminal-beep.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4350C517C24E8F3496E27DBA /* terminal-beep.wav */; };
+		B40954CA368F3E439DBC4A64 /* AccountSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 107727B25B10BA6C1C12BFB1 /* AccountSetupView.swift */; };
+		B9B616B48FE808EE7B3BF9CA /* two-tone-drop.wav in Resources */ = {isa = PBXBuildFile; fileRef = D67D29FACDEA3FC7811748A4 /* two-tone-drop.wav */; };
+		BF56389F4DD58B4C4FF34ECE /* DemoMailbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C56E232491C151D231EB15 /* DemoMailbox.swift */; };
+		BFF3DA688C41687DACCBAE1C /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A95E1FF54A8B235956DA3D63 /* KeychainStore.swift */; };
+		C1D448F81BCBB27E0C9ACEBE /* TodoViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B00EB02A22697CABF22F605 /* TodoViews.swift */; };
+		C5F542081B961D9E28CA369F /* Threading.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2839C1ECA45FC4F96CFF383 /* Threading.swift */; };
+		CF75EAE7EF905FE60B043CB4 /* MailStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11E10EE6D3448CA6E328C8C0 /* MailStore.swift */; };
+		D2E1F1A03D53CBCBD05DE312 /* AccountSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 107727B25B10BA6C1C12BFB1 /* AccountSetupView.swift */; };
+		D41ADDF705C3EF9252581722 /* CoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FADC1AD36C236CEF3827E3C /* CoreTests.swift */; };
+		D4A438BF91FE389A2E4D669D /* SecurityFixesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FFD818416E0CB5178893DFB /* SecurityFixesTests.swift */; };
+		D7DE36206884E876A5C5CF84 /* two-tone-drop.wav in Resources */ = {isa = PBXBuildFile; fileRef = D67D29FACDEA3FC7811748A4 /* two-tone-drop.wav */; };
+		DD3D28D495889CC4BD34A9EC /* Info-iPad.plist in Resources */ = {isa = PBXBuildFile; fileRef = F312CB5CCA00E273F470D355 /* Info-iPad.plist */; };
+		E3228BA777954440A4FACDE3 /* TodoViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B00EB02A22697CABF22F605 /* TodoViews.swift */; };
+		E580C714D375C5FAAF3B5866 /* SMTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9934A764C9C6C2133A36AD3B /* SMTPClient.swift */; };
+		E811764337578508BF4CC69D /* ReleaseReadinessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A636C47EC69AB7BFDB259121 /* ReleaseReadinessTests.swift */; };
+		EBEDC693CC1644CC45F9BCAF /* TodoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6CB7DF37516725890203233 /* TodoItem.swift */; };
+		EDD770D85155E9A854C8D31C /* UXReviewFixesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9E08023A3268A66B208D597 /* UXReviewFixesTests.swift */; };
+		EED4801D861C31AFE1019477 /* SMTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9934A764C9C6C2133A36AD3B /* SMTPClient.swift */; };
+		EFD5477F3452984E87AD7520 /* MailSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2351DA8FE7675DDF5E606173 /* MailSound.swift */; };
+		F287A396911796D5B82FD99C /* SignInAndSendingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB508506CCB3228039A77DF7 /* SignInAndSendingTests.swift */; };
+		F9F9B2001FDF5FA82DE92E17 /* ComposeAddressViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 904C26E648B83B41F2AE09FD /* ComposeAddressViews.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B376CAEA370DCF0FBFCA542D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00DC171EC5F103C7A0664603 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EAE244E636E679192415D2B9;
+			remoteInfo = GreenScreenMail;
+		};
+		C85DF96DD89E49373E0387BC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00DC171EC5F103C7A0664603 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2333CF156067B1645FA02D2A;
+			remoteInfo = GreenScreenMailiPad;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		07014EB0E721C0F4D7F0A41D /* AppSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsView.swift; sourceTree = "<group>"; };
+		077278FEA26E13B0E0181C17 /* AppPassword.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPassword.swift; sourceTree = "<group>"; };
+		0FFD818416E0CB5178893DFB /* SecurityFixesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityFixesTests.swift; sourceTree = "<group>"; };
+		107727B25B10BA6C1C12BFB1 /* AccountSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountSetupView.swift; sourceTree = "<group>"; };
+		11E10EE6D3448CA6E328C8C0 /* MailStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailStore.swift; sourceTree = "<group>"; };
+		187C497EEACFA764649B9CEA /* IMAPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMAPClient.swift; sourceTree = "<group>"; };
+		1ABD8E7858EFE362CA85384D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1B00EB02A22697CABF22F605 /* TodoViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoViews.swift; sourceTree = "<group>"; };
+		1FADC1AD36C236CEF3827E3C /* CoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
+		2351DA8FE7675DDF5E606173 /* MailSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailSound.swift; sourceTree = "<group>"; };
+		26AD4A87C9F6D9E5BFAF88E2 /* GreenScreenMailiPad.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GreenScreenMailiPad.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		27EE47A3139FB460C47EB448 /* GreenScreenMail.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GreenScreenMail.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2FAC630C4BF07DDF694B4623 /* FeatureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureTests.swift; sourceTree = "<group>"; };
+		3A3270E5EDC4331BC0A76CC9 /* GreenScreenMailApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GreenScreenMailApp.swift; sourceTree = "<group>"; };
+		4350C517C24E8F3496E27DBA /* terminal-beep.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "terminal-beep.wav"; sourceTree = "<group>"; };
+		45C6117624629F339B5E1108 /* ConnectionLifecycleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionLifecycleTests.swift; sourceTree = "<group>"; };
+		47E094F4AA51563AD8B831FD /* GreenScreenMailUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GreenScreenMailUITests.swift; sourceTree = "<group>"; };
+		56DFFD3BA9CF36C31C0D78EE /* AddressBook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddressBook.swift; sourceTree = "<group>"; };
+		5853BC9350D5F6FE36963F9C /* MailViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailViews.swift; sourceTree = "<group>"; };
+		728E909EEA11E3BCB40B0357 /* Engagement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engagement.swift; sourceTree = "<group>"; };
+		73FCCE83CCCF846215A04558 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		77B150F828C444EC2DA111FD /* MailModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MailModels.swift; sourceTree = "<group>"; };
+		783BFDC4645812DB98F74E4C /* TodoFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoFormView.swift; sourceTree = "<group>"; };
+		7C96D285BED9C0B391D33D46 /* AutoSaveRecipientsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoSaveRecipientsTests.swift; sourceTree = "<group>"; };
+		7CB149DB9247BA98B24B8890 /* NetworkConnect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkConnect.swift; sourceTree = "<group>"; };
+		89168D75243C24E72F89528B /* AccountSwitchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountSwitchTests.swift; sourceTree = "<group>"; };
+		8CB9EF489BC4851A1F75054E /* EngagementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngagementTests.swift; sourceTree = "<group>"; };
+		904C26E648B83B41F2AE09FD /* ComposeAddressViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposeAddressViews.swift; sourceTree = "<group>"; };
+		977AA22B67FC63A4A1266BA5 /* GreenScreenMail.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GreenScreenMail.entitlements; sourceTree = "<group>"; };
+		9934A764C9C6C2133A36AD3B /* SMTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SMTPClient.swift; sourceTree = "<group>"; };
+		A60D0940B8A245BC518676B6 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A636C47EC69AB7BFDB259121 /* ReleaseReadinessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReleaseReadinessTests.swift; sourceTree = "<group>"; };
+		A95E1FF54A8B235956DA3D63 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		AD4519B9957F9E34B5DA01F1 /* MainMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuView.swift; sourceTree = "<group>"; };
+		AEF897D69A1D5BD33DA8D22C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B5C56E232491C151D231EB15 /* DemoMailbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoMailbox.swift; sourceTree = "<group>"; };
+		C3F100C8D51EC58143977BCF /* mailbox-triad.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "mailbox-triad.wav"; sourceTree = "<group>"; };
+		C6CB7DF37516725890203233 /* TodoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoItem.swift; sourceTree = "<group>"; };
+		C792FE3263604D59676DA357 /* UsabilityFixesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsabilityFixesTests.swift; sourceTree = "<group>"; };
+		C9E08023A3268A66B208D597 /* UXReviewFixesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UXReviewFixesTests.swift; sourceTree = "<group>"; };
+		CB508506CCB3228039A77DF7 /* SignInAndSendingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInAndSendingTests.swift; sourceTree = "<group>"; };
+		D67D29FACDEA3FC7811748A4 /* two-tone-drop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "two-tone-drop.wav"; sourceTree = "<group>"; };
+		D6DE4EF3BBCFE37497F821A8 /* GreenScreenMailUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GreenScreenMailUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D99661B509014ABC371DCA11 /* MessageBodyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBodyTests.swift; sourceTree = "<group>"; };
+		E2839C1ECA45FC4F96CFF383 /* Threading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Threading.swift; sourceTree = "<group>"; };
+		E416F6A17B6276DA9A58C7FC /* OAuthSignIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OAuthSignIn.swift; sourceTree = "<group>"; };
+		E55ACC7829D04320BBF49698 /* GreenScreenMailTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GreenScreenMailTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E751322388699EB7E09DFA5B /* ConversationViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationViewTests.swift; sourceTree = "<group>"; };
+		F312CB5CCA00E273F470D355 /* Info-iPad.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Info-iPad.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		01FCF54263913D5380373736 = {
+			isa = PBXGroup;
+			children = (
+				C5B1490DBC796C90C472C190 /* GreenScreenMail */,
+				58C8518D61A01FDCBB16115E /* GreenScreenMailTests */,
+				A637A32AD52E832227910ACA /* GreenScreenMailUITests */,
+				463C054AEA7C02D714D6F619 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0702B3C482C7CBDC0D499BE8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				56DFFD3BA9CF36C31C0D78EE /* AddressBook.swift */,
+				B5C56E232491C151D231EB15 /* DemoMailbox.swift */,
+				77B150F828C444EC2DA111FD /* MailModels.swift */,
+				E2839C1ECA45FC4F96CFF383 /* Threading.swift */,
+				C6CB7DF37516725890203233 /* TodoItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3027EFE0D167312069FE21C1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				107727B25B10BA6C1C12BFB1 /* AccountSetupView.swift */,
+				07014EB0E721C0F4D7F0A41D /* AppSettingsView.swift */,
+				904C26E648B83B41F2AE09FD /* ComposeAddressViews.swift */,
+				5853BC9350D5F6FE36963F9C /* MailViews.swift */,
+				AD4519B9957F9E34B5DA01F1 /* MainMenuView.swift */,
+				783BFDC4645812DB98F74E4C /* TodoFormView.swift */,
+				1B00EB02A22697CABF22F605 /* TodoViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		463C054AEA7C02D714D6F619 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				27EE47A3139FB460C47EB448 /* GreenScreenMail.app */,
+				26AD4A87C9F6D9E5BFAF88E2 /* GreenScreenMailiPad.app */,
+				E55ACC7829D04320BBF49698 /* GreenScreenMailTests.xctest */,
+				D6DE4EF3BBCFE37497F821A8 /* GreenScreenMailUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		58C8518D61A01FDCBB16115E /* GreenScreenMailTests */ = {
+			isa = PBXGroup;
+			children = (
+				89168D75243C24E72F89528B /* AccountSwitchTests.swift */,
+				7C96D285BED9C0B391D33D46 /* AutoSaveRecipientsTests.swift */,
+				45C6117624629F339B5E1108 /* ConnectionLifecycleTests.swift */,
+				E751322388699EB7E09DFA5B /* ConversationViewTests.swift */,
+				1FADC1AD36C236CEF3827E3C /* CoreTests.swift */,
+				8CB9EF489BC4851A1F75054E /* EngagementTests.swift */,
+				2FAC630C4BF07DDF694B4623 /* FeatureTests.swift */,
+				D99661B509014ABC371DCA11 /* MessageBodyTests.swift */,
+				A636C47EC69AB7BFDB259121 /* ReleaseReadinessTests.swift */,
+				0FFD818416E0CB5178893DFB /* SecurityFixesTests.swift */,
+				CB508506CCB3228039A77DF7 /* SignInAndSendingTests.swift */,
+				C792FE3263604D59676DA357 /* UsabilityFixesTests.swift */,
+				C9E08023A3268A66B208D597 /* UXReviewFixesTests.swift */,
+			);
+			path = GreenScreenMailTests;
+			sourceTree = "<group>";
+		};
+		A637A32AD52E832227910ACA /* GreenScreenMailUITests */ = {
+			isa = PBXGroup;
+			children = (
+				47E094F4AA51563AD8B831FD /* GreenScreenMailUITests.swift */,
+			);
+			path = GreenScreenMailUITests;
+			sourceTree = "<group>";
+		};
+		C0ABF9E9A3FD6521408BD3C3 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				C3F100C8D51EC58143977BCF /* mailbox-triad.wav */,
+				4350C517C24E8F3496E27DBA /* terminal-beep.wav */,
+				D67D29FACDEA3FC7811748A4 /* two-tone-drop.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		C5B1490DBC796C90C472C190 /* GreenScreenMail */ = {
+			isa = PBXGroup;
+			children = (
+				1ABD8E7858EFE362CA85384D /* Assets.xcassets */,
+				73FCCE83CCCF846215A04558 /* ContentView.swift */,
+				728E909EEA11E3BCB40B0357 /* Engagement.swift */,
+				977AA22B67FC63A4A1266BA5 /* GreenScreenMail.entitlements */,
+				3A3270E5EDC4331BC0A76CC9 /* GreenScreenMailApp.swift */,
+				F312CB5CCA00E273F470D355 /* Info-iPad.plist */,
+				AEF897D69A1D5BD33DA8D22C /* PrivacyInfo.xcprivacy */,
+				A60D0940B8A245BC518676B6 /* Theme.swift */,
+				D313F1A6BB4AB4F09F67B961 /* Mail */,
+				0702B3C482C7CBDC0D499BE8 /* Models */,
+				C0ABF9E9A3FD6521408BD3C3 /* Sounds */,
+				3027EFE0D167312069FE21C1 /* Views */,
+			);
+			path = GreenScreenMail;
+			sourceTree = "<group>";
+		};
+		D313F1A6BB4AB4F09F67B961 /* Mail */ = {
+			isa = PBXGroup;
+			children = (
+				077278FEA26E13B0E0181C17 /* AppPassword.swift */,
+				187C497EEACFA764649B9CEA /* IMAPClient.swift */,
+				A95E1FF54A8B235956DA3D63 /* KeychainStore.swift */,
+				2351DA8FE7675DDF5E606173 /* MailSound.swift */,
+				11E10EE6D3448CA6E328C8C0 /* MailStore.swift */,
+				7CB149DB9247BA98B24B8890 /* NetworkConnect.swift */,
+				E416F6A17B6276DA9A58C7FC /* OAuthSignIn.swift */,
+				9934A764C9C6C2133A36AD3B /* SMTPClient.swift */,
+			);
+			path = Mail;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2333CF156067B1645FA02D2A /* GreenScreenMailiPad */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2389947844C309923990035A /* Build configuration list for PBXNativeTarget "GreenScreenMailiPad" */;
+			buildPhases = (
+				341F7AB39B00A38C62D9C0C8 /* Sources */,
+				6B51E317D8C12844DAD0B7E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GreenScreenMailiPad;
+			packageProductDependencies = (
+			);
+			productName = GreenScreenMailiPad;
+			productReference = 26AD4A87C9F6D9E5BFAF88E2 /* GreenScreenMailiPad.app */;
+			productType = "com.apple.product-type.application";
+		};
+		32443383D71858E039A9375D /* GreenScreenMailUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F0DE91E5FE2C053CEC02B677 /* Build configuration list for PBXNativeTarget "GreenScreenMailUITests" */;
+			buildPhases = (
+				54D1FE3C0C8892BD7981F25B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B6188A72EE8DF621EDAE58AE /* PBXTargetDependency */,
+			);
+			name = GreenScreenMailUITests;
+			packageProductDependencies = (
+			);
+			productName = GreenScreenMailUITests;
+			productReference = D6DE4EF3BBCFE37497F821A8 /* GreenScreenMailUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		731B1D4E46A83B559EFC9E9A /* GreenScreenMailTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B3F36674E78C87BEEB62FA7 /* Build configuration list for PBXNativeTarget "GreenScreenMailTests" */;
+			buildPhases = (
+				5B94C391D0FDB3238BAD86F6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5E221A401589732007B787C7 /* PBXTargetDependency */,
+			);
+			name = GreenScreenMailTests;
+			packageProductDependencies = (
+			);
+			productName = GreenScreenMailTests;
+			productReference = E55ACC7829D04320BBF49698 /* GreenScreenMailTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EAE244E636E679192415D2B9 /* GreenScreenMail */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81438348B237C7B45197FE58 /* Build configuration list for PBXNativeTarget "GreenScreenMail" */;
+			buildPhases = (
+				403B292B830E3DF0953EDF5C /* Sources */,
+				FA73FB5C54E8E7E2D5D4F1CB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GreenScreenMail;
+			packageProductDependencies = (
+			);
+			productName = GreenScreenMail;
+			productReference = 27EE47A3139FB460C47EB448 /* GreenScreenMail.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00DC171EC5F103C7A0664603 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2333CF156067B1645FA02D2A = {
+						ProvisioningStyle = Automatic;
+					};
+					32443383D71858E039A9375D = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 2333CF156067B1645FA02D2A;
+					};
+					731B1D4E46A83B559EFC9E9A = {
+						ProvisioningStyle = Automatic;
+					};
+					EAE244E636E679192415D2B9 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CF9A7AE5FD1EDA693EA7CB19 /* Build configuration list for PBXProject "GreenScreenMail" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 01FCF54263913D5380373736;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 463C054AEA7C02D714D6F619 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EAE244E636E679192415D2B9 /* GreenScreenMail */,
+				731B1D4E46A83B559EFC9E9A /* GreenScreenMailTests */,
+				32443383D71858E039A9375D /* GreenScreenMailUITests */,
+				2333CF156067B1645FA02D2A /* GreenScreenMailiPad */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6B51E317D8C12844DAD0B7E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F941284BC04073EDE3BA507 /* Assets.xcassets in Resources */,
+				013B5F500F086EF2DA187D5C /* PrivacyInfo.xcprivacy in Resources */,
+				09ED4A0FDC385E1623A162D1 /* mailbox-triad.wav in Resources */,
+				B0AC2BC1D0508A5D41401CB1 /* terminal-beep.wav in Resources */,
+				D7DE36206884E876A5C5CF84 /* two-tone-drop.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA73FB5C54E8E7E2D5D4F1CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1364485F79AD3C079AA91CA9 /* Assets.xcassets in Resources */,
+				DD3D28D495889CC4BD34A9EC /* Info-iPad.plist in Resources */,
+				693980B257DFD821CC267267 /* PrivacyInfo.xcprivacy in Resources */,
+				1C7E5BDDBD3C5F8FE5B5E4E1 /* mailbox-triad.wav in Resources */,
+				98A0192AEF85E6748FDE5449 /* terminal-beep.wav in Resources */,
+				B9B616B48FE808EE7B3BF9CA /* two-tone-drop.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		341F7AB39B00A38C62D9C0C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2E1F1A03D53CBCBD05DE312 /* AccountSetupView.swift in Sources */,
+				2DDAF7E418F8A0C8E4768E34 /* AddressBook.swift in Sources */,
+				24FBEF3531FE7F67C26351D0 /* AppPassword.swift in Sources */,
+				A6D16F0F8BCB466AE40A51C9 /* AppSettingsView.swift in Sources */,
+				45DE01475A2CFE281287D2E7 /* ComposeAddressViews.swift in Sources */,
+				7984DAD926EA5B74192CDC52 /* ContentView.swift in Sources */,
+				BF56389F4DD58B4C4FF34ECE /* DemoMailbox.swift in Sources */,
+				30AFA2035D9FD32A4CAB77D8 /* Engagement.swift in Sources */,
+				A04A404FB3C1C94467DD62F9 /* GreenScreenMailApp.swift in Sources */,
+				796484B0A8D581CA89A84C97 /* IMAPClient.swift in Sources */,
+				BFF3DA688C41687DACCBAE1C /* KeychainStore.swift in Sources */,
+				9925A677475AAE35BD89AF38 /* MailModels.swift in Sources */,
+				648492508ACC8C71E2A1EA49 /* MailSound.swift in Sources */,
+				044C4518A2D8231D36D99D2F /* MailStore.swift in Sources */,
+				36D25A7F9E4DB6C4679BB438 /* MailViews.swift in Sources */,
+				955B6565346A366349F05566 /* MainMenuView.swift in Sources */,
+				7945CB2FFBD92FFD79C5B853 /* NetworkConnect.swift in Sources */,
+				B0AC0B0A8A8E709431F33076 /* OAuthSignIn.swift in Sources */,
+				EED4801D861C31AFE1019477 /* SMTPClient.swift in Sources */,
+				7EC2E0D06EC0A16C28829D63 /* Theme.swift in Sources */,
+				28C08DB866C39629898FFC75 /* Threading.swift in Sources */,
+				AD17619828C39839D1DF73B1 /* TodoFormView.swift in Sources */,
+				EBEDC693CC1644CC45F9BCAF /* TodoItem.swift in Sources */,
+				C1D448F81BCBB27E0C9ACEBE /* TodoViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		403B292B830E3DF0953EDF5C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B40954CA368F3E439DBC4A64 /* AccountSetupView.swift in Sources */,
+				05854630FD5F2C901CD58BDE /* AddressBook.swift in Sources */,
+				014A0239265E5445AE9934FF /* AppPassword.swift in Sources */,
+				8A5A154D6F65834F4D24B79F /* AppSettingsView.swift in Sources */,
+				F9F9B2001FDF5FA82DE92E17 /* ComposeAddressViews.swift in Sources */,
+				6D4E7E230777C9CBCF7B0925 /* ContentView.swift in Sources */,
+				282B4D9DEDA3AC043867DB98 /* DemoMailbox.swift in Sources */,
+				1B20260386192502E0E1E032 /* Engagement.swift in Sources */,
+				40F9EE0940569DCD0D5BB483 /* GreenScreenMailApp.swift in Sources */,
+				13622BF189D104E994B701FB /* IMAPClient.swift in Sources */,
+				551A72B8369EF867DAC2634A /* KeychainStore.swift in Sources */,
+				7467EF55377FE364A0EF80BB /* MailModels.swift in Sources */,
+				EFD5477F3452984E87AD7520 /* MailSound.swift in Sources */,
+				CF75EAE7EF905FE60B043CB4 /* MailStore.swift in Sources */,
+				7D9D251CDB16F1B140B1243C /* MailViews.swift in Sources */,
+				00F6912A1E88A9B8D6488C23 /* MainMenuView.swift in Sources */,
+				8CF71234C69F4D83D573B403 /* NetworkConnect.swift in Sources */,
+				6FCA7DFA3AA6564AD71D01A0 /* OAuthSignIn.swift in Sources */,
+				E580C714D375C5FAAF3B5866 /* SMTPClient.swift in Sources */,
+				5B3BA56254109D57F6C5EBE0 /* Theme.swift in Sources */,
+				C5F542081B961D9E28CA369F /* Threading.swift in Sources */,
+				1FB723537150FAADFA7D5833 /* TodoFormView.swift in Sources */,
+				7EC886461A568388F6BEC343 /* TodoItem.swift in Sources */,
+				E3228BA777954440A4FACDE3 /* TodoViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		54D1FE3C0C8892BD7981F25B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C5909584044C5F9FC28E962 /* GreenScreenMailUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B94C391D0FDB3238BAD86F6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6110881221C767AA34EC18A1 /* AccountSwitchTests.swift in Sources */,
+				348D11D28BD8BB26A0CDECBF /* AutoSaveRecipientsTests.swift in Sources */,
+				8DEED624001CE16A5B8D51FF /* ConnectionLifecycleTests.swift in Sources */,
+				65FD94BA92B8F2D7474E4507 /* ConversationViewTests.swift in Sources */,
+				D41ADDF705C3EF9252581722 /* CoreTests.swift in Sources */,
+				0A9A805F1D975094768A0624 /* EngagementTests.swift in Sources */,
+				9064CF63114E9D5075E51692 /* FeatureTests.swift in Sources */,
+				1A58C48891AD58C90992A577 /* MessageBodyTests.swift in Sources */,
+				E811764337578508BF4CC69D /* ReleaseReadinessTests.swift in Sources */,
+				D4A438BF91FE389A2E4D669D /* SecurityFixesTests.swift in Sources */,
+				F287A396911796D5B82FD99C /* SignInAndSendingTests.swift in Sources */,
+				EDD770D85155E9A854C8D31C /* UXReviewFixesTests.swift in Sources */,
+				3F3FD2AFD90A978AC372F329 /* UsabilityFixesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5E221A401589732007B787C7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EAE244E636E679192415D2B9 /* GreenScreenMail */;
+			targetProxy = B376CAEA370DCF0FBFCA542D /* PBXContainerItemProxy */;
+		};
+		B6188A72EE8DF621EDAE58AE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2333CF156067B1645FA02D2A /* GreenScreenMailiPad */;
+			targetProxy = C85DF96DD89E49373E0387BC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0919B609F23FF8FE04AF2B90 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 18;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		0CA8F6CA77A2FBBB814785F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GreenScreenMail/GreenScreenMail.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "GreenScreenMail/Info-iPad.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "GreenScreen Mail";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesbaker.greenscreenmail;
+				PRODUCT_NAME = GreenScreenMail;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) IPAD_TARGET";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		169ED103EB5964DD6724DA26 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"BUNDLE_LOADER[sdk=iphone*]" = "$(BUILT_PRODUCTS_DIR)/GreenScreenMail.app/GreenScreenMail";
+				"BUNDLE_LOADER[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/GreenScreenMail.app/Contents/MacOS/GreenScreenMail";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesbaker.greenscreenmail.tests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GreenScreenMail.app/GreenScreenMail";
+				"TEST_HOST[sdk=iphone*]" = "$(BUILT_PRODUCTS_DIR)/GreenScreenMail.app/GreenScreenMail";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/GreenScreenMail.app/Contents/MacOS/GreenScreenMail";
+			};
+			name = Debug;
+		};
+		34A186784125AE940E7EFEC1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GreenScreenMail/GreenScreenMail.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "GreenScreen Mail";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesbaker.greenscreenmail;
+				PRODUCT_NAME = GreenScreenMail;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5D2DE2F8AAFC071BB14812BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 18;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		643814FEF40CBAD3AFD2C33C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesbaker.greenscreenmail.uitests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GreenScreenMailiPad;
+			};
+			name = Release;
+		};
+		6D47C4181C032A16B2A64BAE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GreenScreenMail/GreenScreenMail.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "GreenScreen Mail";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesbaker.greenscreenmail;
+				PRODUCT_NAME = GreenScreenMail;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		739BE51A9446DBF20B737243 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"BUNDLE_LOADER[sdk=iphone*]" = "$(BUILT_PRODUCTS_DIR)/GreenScreenMail.app/GreenScreenMail";
+				"BUNDLE_LOADER[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/GreenScreenMail.app/Contents/MacOS/GreenScreenMail";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesbaker.greenscreenmail.tests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GreenScreenMail.app/GreenScreenMail";
+				"TEST_HOST[sdk=iphone*]" = "$(BUILT_PRODUCTS_DIR)/GreenScreenMail.app/GreenScreenMail";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/GreenScreenMail.app/Contents/MacOS/GreenScreenMail";
+			};
+			name = Release;
+		};
+		A7F9BEC6768EE53890894B48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GreenScreenMail/GreenScreenMail.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "GreenScreenMail/Info-iPad.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "GreenScreen Mail";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesbaker.greenscreenmail;
+				PRODUCT_NAME = GreenScreenMail;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) IPAD_TARGET";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BDA483D8A0ABE7DF15724A09 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jamesbaker.greenscreenmail.uitests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GreenScreenMailiPad;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2389947844C309923990035A /* Build configuration list for PBXNativeTarget "GreenScreenMailiPad" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7F9BEC6768EE53890894B48 /* Debug */,
+				0CA8F6CA77A2FBBB814785F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5B3F36674E78C87BEEB62FA7 /* Build configuration list for PBXNativeTarget "GreenScreenMailTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				169ED103EB5964DD6724DA26 /* Debug */,
+				739BE51A9446DBF20B737243 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		81438348B237C7B45197FE58 /* Build configuration list for PBXNativeTarget "GreenScreenMail" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D47C4181C032A16B2A64BAE /* Debug */,
+				34A186784125AE940E7EFEC1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CF9A7AE5FD1EDA693EA7CB19 /* Build configuration list for PBXProject "GreenScreenMail" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D2DE2F8AAFC071BB14812BF /* Debug */,
+				0919B609F23FF8FE04AF2B90 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F0DE91E5FE2C053CEC02B677 /* Build configuration list for PBXNativeTarget "GreenScreenMailUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BDA483D8A0ABE7DF15724A09 /* Debug */,
+				643814FEF40CBAD3AFD2C33C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 00DC171EC5F103C7A0664603 /* Project object */;
+}
